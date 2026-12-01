@@ -30,7 +30,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "j",
     "status": "down",
-    "uptime": "30.39%",
+    "uptime": "30.38%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -41,7 +41,7 @@
     "timeMonth": 587,
     "timeYear": 622,
     "dailyMinutesDown": {
-      "2026-12-01": 825,
+      "2026-12-01": 1425,
       "2026-11-30": 1440,
       "2026-11-29": 1440,
       "2026-11-28": 1440,
@@ -423,7 +423,7 @@
     "timeDay": 676,
     "timeWeek": 580,
     "timeMonth": 599,
-    "timeYear": 688,
+    "timeYear": 689,
     "dailyMinutesDown": {
       "2026-07-26": 58,
       "2026-08-08": 25,
@@ -442,17 +442,17 @@
     "url": "https://www.pcdvd.com.tw",
     "icon": "https://icons.duckduckgo.com/ip3/www.pcdvd.com.tw.ico",
     "slug": "pcdvd",
-    "status": "up",
+    "status": "down",
     "uptime": "96.68%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "97.82%",
-    "uptimeMonth": "90.99%",
+    "uptimeMonth": "91.64%",
     "uptimeYear": "94.03%",
-    "time": 2764,
-    "timeDay": 9094,
-    "timeWeek": 4726,
-    "timeMonth": 4530,
-    "timeYear": 2862,
+    "time": 2763,
+    "timeDay": 4672,
+    "timeWeek": 4229,
+    "timeMonth": 4177,
+    "timeYear": 2861,
     "dailyMinutesDown": {
       "2025-12-15": 704,
       "2025-12-14": 305,
@@ -510,7 +510,8 @@
       "2026-11-06": 198,
       "2026-11-19": 1001,
       "2026-11-29": 216,
-      "2026-11-28": 4
+      "2026-11-28": 4,
+      "2026-12-01": 0
     }
   },
   {
