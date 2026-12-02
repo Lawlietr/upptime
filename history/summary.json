@@ -41,7 +41,7 @@
     "timeMonth": 602,
     "timeYear": 622,
     "dailyMinutesDown": {
-      "2026-12-02": 1084,
+      "2026-12-02": 1183,
       "2026-12-01": 1440,
       "2026-11-30": 1440,
       "2026-11-29": 1440,
@@ -446,12 +446,12 @@
     "uptime": "96.59%",
     "uptimeDay": "23.69%",
     "uptimeWeek": "86.92%",
-    "uptimeMonth": "91.60%",
+    "uptimeMonth": "91.78%",
     "uptimeYear": "93.82%",
     "time": 2769,
     "timeDay": 2072,
     "timeWeek": 3916,
-    "timeMonth": 4205,
+    "timeMonth": 4296,
     "timeYear": 2863,
     "dailyMinutesDown": {
       "2025-12-15": 704,
