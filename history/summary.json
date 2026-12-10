@@ -41,7 +41,7 @@
     "timeMonth": 527,
     "timeYear": 617,
     "dailyMinutesDown": {
-      "2026-12-10": 671,
+      "2026-12-10": 754,
       "2026-12-09": 1440,
       "2026-12-08": 1440,
       "2026-12-07": 1440,
@@ -443,11 +443,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.pcdvd.com.tw.ico",
     "slug": "pcdvd",
     "status": "down",
-    "uptime": "96.49%",
+    "uptime": "96.48%",
     "uptimeDay": "84.80%",
-    "uptimeWeek": "83.08%",
-    "uptimeMonth": "90.81%",
-    "uptimeYear": "93.50%",
+    "uptimeWeek": "82.25%",
+    "uptimeMonth": "90.62%",
+    "uptimeYear": "93.48%",
     "time": 2785,
     "timeDay": 2847,
     "timeWeek": 1464,
@@ -516,7 +516,7 @@
       "2026-12-06": 372,
       "2026-12-09": 889,
       "2026-12-08": 445,
-      "2026-12-10": 0
+      "2026-12-10": 84
     }
   },
   {
