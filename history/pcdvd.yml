@@ -1,7 +1,7 @@
 url: https://www.pcdvd.com.tw
-status: up
-code: 200
-responseTime: 5517
-lastUpdated: 2026-12-09T14:49:07.925Z
+status: down
+code: 502
+responseTime: 177
+lastUpdated: 2026-12-10T11:10:20.732Z
 startTime: 2024-07-23T06:28:03.768Z
 generator: Upptime <https://github.com/upptime/upptime>
